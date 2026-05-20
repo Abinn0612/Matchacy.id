@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matchacy - Save Your Mood, Make a Better Move!</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="Matchacy Logo">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text reveal">
+        <span class="hero-tagline">Premium Matcha Experience</span>
+        <h1>Save Your Mood, <br>Make a Better Move!</h1>
+        <p>Menghadirkan harmoni rasa matcha autentik yang berpadu dengan kelembutan susu premium. Dibuat khusus untuk menyegarkan setiap langkah aktivitas hari-hari Anda.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+          <a href="https://gofood.co.id/jakarta/restaurant/matchacy-stasiun-pondok-cina-4eaf0997-4f53-41c9-9a5f-872a5568885a" target="_blank" class="btn btn-secondary">
+            <i class="fa-solid fa-motorcycle"></i> Order GoFood
+          </a>
+        </div>
+      </div>
+      
+      <!-- Interactive Sliding Banner -->
+      <div class="hero-display reveal">
+        <div class="slide-wrapper">
+          <img src="latte.jpg" id="heroSlide" alt="Matchacy Beverage" class="slide-img fade">
+          <div class="slide-info">
+            <span class="slide-badge" id="slideBadge">Best Seller</span>
+            <h3 id="slideTitle">Latte-Cy</h3>
+            <p id="slideDesc">Matcha Coated in Creamy Milk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Section -->
+  <section id="tentang" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-box reveal">
+          <img src="story.jpg" alt="Matchacy Story">
+        </div>
+        <div class="about-content reveal">
+          <span class="sub-title">Our Story</span>
+          <h2>Keseimbangan Rasa dalam Setiap Tegukan</h2>
+          <p>Matchacy lahir dari kecintaan kami terhadap cita rasa matcha autentik. Kami percaya bahwa minuman berkualitas tidak hanya memanjakan lidah, namun juga mampu meningkatkan suasana hati Anda sepanjang hari.</p>
+          <p>Dengan memadukan bubuk matcha murni pilihan serta bahan-bahan premium segar, kami menyajikan varian rasa yang seimbang—tidak terlalu manis, bertekstur lembut, dan menjaga keaslian rasa alami teh hijau.</p>
+          <div class="about-points">
+            <div class="point-item">
+              <span class="point-num">01</span>
+              <div>
+                <h4>Bahan Premium Murni</h4>
+                <p>Menggunakan bubuk matcha pilihan tanpa campuran perisa buatan.</p>
+              </div>
+            </div>
+            <div class="point-item">
+              <span class="point-num">02</span>
+              <div>
+                <h4>Manis yang Seimbang</h4>
+                <p>Tersedia opsi normal dan less sugar untuk menyesuaikan selera sehat Anda.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Varian Menu Matchacy</h2>
+        <p>Pilih rasa favorit Anda untuk menemani aktivitas hari ini.</p>
+      </div>
+      
+      <div class="menu-grid">
+        <!-- 1. Usu-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <img src="usu.jpg" alt="Usu-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Pure Matcha</span>
+            <h3>Usu-Cy</h3>
+            <p>"A Masterpiece of Matcha" (Matcha + Water)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 11.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Latte-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <div class="card-badge">Best Seller</div>
+            <img src="latte.jpg" alt="Latte-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Creamy Milk</span>
+            <h3>Latte-Cy</h3>
+            <p>"Matcha Coated in Creamy Milk" (Matcha + Milk)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 15.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Strawberry-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <img src="strawberry.jpg" alt="Strawberry-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Fruity Twist</span>
+            <h3>Strawberry-Cy</h3>
+            <p>"A Delicate Fusion of Berry & Green" (Matcha, Milk & Strawberry)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 17.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Blueberry-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <img src="blueberry.jpg" alt="Blueberry-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Bold Sweetness</span>
+            <h3>Blueberry-Cy</h3>
+            <p>"The Bold Elegance of Blueberry" (Matcha, Milk, & Blueberry)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 17.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Mango-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <img src="mango.jpg" alt="Mango-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Tropical Burst</span>
+            <h3>Mango-Cy</h3>
+            <p>"A Tropical Burst of Sunshine" (Matcha, Milk, & Mango)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 17.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Brownsugar-Cy -->
+        <div class="menu-card reveal">
+          <div class="menu-img-wrapper">
+            <img src="brownsugar.jpg" alt="Brownsugar-Cy">
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Earthy Sweetness</span>
+            <h3>Brownsugar-Cy</h3>
+            <p>"An Earthy Harmony of Traditional Sweetness" (Matcha, Milk & Aren)</p>
+            <div class="menu-footer">
+              <span class="price">Rp 17.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimoni" class="testi-section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Ulasan Sahabat Matchacy</h2>
+        <p>Cerita kebahagiaan dari mereka yang telah mencoba.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">"Rasa matchanya premium sekali, pas pahitnya dan Latte-Cy sangat lembut di mulut. Selalu jadi pilihan utama saya sepulang kerja lewat Stasiun Pondok Cina."</p>
+          <div class="testi-user">
+            <h4>Andini Putri</h4>
+            <span>Mahasiswi</span>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">"Sangat suka Strawberry-Cy! Kombinasi stroberi segar dengan kepekatan matcha terasa seimbang dan tidak terlalu manis."</p>
+          <div class="testi-user">
+            <h4>Rian Hidayat</h4>
+            <span>Karyawan Swasta</span>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testi-text">"Pelayanannya cepat, kemasannya rapi. Rekomendasi buat pencinta matcha autentik yang butuh kesegaran instan."</p>
+          <div class="testi-user">
+            <h4>Siti Rahma</h4>
+            <span>Daily Commuter</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak Section -->
+  <section id="kontak" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="sub-title">Get In Touch</span>
+          <h2>Hubungi Matchacy</h2>
+          <p>Butuh informasi lebih lanjut atau ingin memesan langsung untuk acara spesial Anda? Hubungi kami atau kunjungi langsung kedai kami.</p>
+          
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h4>Lokasi Kedai</h4>
+                <p>Jl. Stasiun Pondok Cina, RT.01/RW.08, Pondok Cina, Kec. Beji, Kota Depok, Jawa Barat 16424</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <h4>Jam Operasional</h4>
+                <p>Setiap Hari: 10:00 - 21:00 WIB</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/matchacy.id/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@matchacy.id" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://gofood.co.id/jakarta/restaurant/matchacy-stasiun-pondok-cina-4eaf0997-4f53-41c9-9a5f-872a5568885a" target="_blank" aria-label="GoFood"><i class="fa-solid fa-motorcycle"></i></a>
+            <a href="mailto:matchacy.id@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-container reveal">
+          <h3>Kirim Kritik & Saran</h3>
+          <p>Tulis pesan Anda di bawah ini, pesan akan langsung terkirim ke WhatsApp kami.</p>
+          <form id="waForm">
+            <div class="form-group">
+              <input type="text" id="clientName" required placeholder="Nama Lengkap Anda">
+            </div>
+            <div class="form-group">
+              <textarea id="clientMessage" rows="5" required placeholder="Tulis pesan atau masukan Anda di sini..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Kirim ke WhatsApp <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 Matchacy. All Rights Reserved.</p>
+        <p class="footer-sub">www.matchacy.id</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
